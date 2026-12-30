@@ -1,8 +1,9 @@
 # Your Bus Drove Right Past Your Stop - One-Sentence Excuse
-# Title: Seeing Other Vehicles
+# Title: Just Transport
+# Rebuild R2: offended coworker, Priya's own words against her.
 import os
 
-ENTRY = "I saw you waving at 8:05, Priya, but after you left me for that silver taxi in yesterday's rain, I assumed we were seeing other vehicles."
+ENTRY = "At 8:05, Priya, after 214 mornings of your wet umbrella, leaking soup and breakup tears, I remembered you calling me 'just transport' yesterday — so transport kept its schedule."
 
 
 def main():

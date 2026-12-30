@@ -8,9 +8,10 @@ Entry for the [make.fun](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-p
 "Your Bus Drove Right Past Your Stop - One-Sentence Excuse".
 
 `main.py` writes a single sentence to `entry.txt` in the output
-directory (`$MAKEFUN_OUTPUT_DIR`, falling back to `/output`): the bus
-saw Priya waving at 8:05, but after she left it for a silver taxi in
-yesterday's rain, it assumed they were seeing other vehicles.
+directory (`$MAKEFUN_OUTPUT_DIR`, falling back to `/output`): after
+214 mornings of Priya's wet umbrella, leaking soup and breakup tears,
+the bus remembered being called "just transport" — so transport kept
+its schedule.
 
 ## Run
 
