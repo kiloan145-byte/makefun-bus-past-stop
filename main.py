@@ -1,9 +1,9 @@
 # Your Bus Drove Right Past Your Stop - One-Sentence Excuse
-# Title: Just Transport
-# Rebuild R2: offended coworker, Priya's own words against her.
+# Title: One More Stop of Dignity
+# Final rebuild: the bus protects Priya from her mother's public verdict.
 import os
 
-ENTRY = "At 8:05, Priya, after 214 mornings of your wet umbrella, leaking soup and breakup tears, I remembered you calling me 'just transport' yesterday — so transport kept its schedule."
+ENTRY = "I passed you at 8:05, Priya, because your mother boarded at 8:04, took your seat, and told all 31 passengers why you're still single; I was buying you one more stop of dignity."
 
 
 def main():

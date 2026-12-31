@@ -8,22 +8,19 @@ Entry for the [make.fun](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-p
 "Your Bus Drove Right Past Your Stop - One-Sentence Excuse".
 
 `main.py` writes a single sentence to `entry.txt` in the output
-directory (`$MAKEFUN_OUTPUT_DIR`, falling back to `/output`): after
-214 mornings of Priya's wet umbrella, leaking soup and breakup tears,
-the bus remembered being called "just transport" — so transport kept
-its schedule.
+directory (`$MAKEFUN_OUTPUT_DIR`, falling back to `/output`). Priya's
+mother boards one minute before Priya's stop, takes her seat, and
+tells all 31 passengers why Priya is still single. The bus drives
+past to buy Priya one more stop of dignity.
 
 ## Why this excuse
 
-The first version made the bus a jealous lover who had seen Priya
-with a silver taxi. It placed outside the prize places, so this
-rebuild changes the relationship instead of polishing the same joke.
-Now the bus is a coworker who showed up for 214 mornings, carried the
-wet umbrella and the leaking soup, and listened through the breakup.
-Priya's own dismissal, "just transport", is the evidence against her.
-The bus does not plead, threaten or explain the timetable at length.
-It simply accepts the job title she gave it and keeps its schedule.
-That final verdict is the whole punishment, and it lands in one line.
+The jealous-taxi version placed far outside the prize places, and
+the offended-coworker rebuild fell much further. This final rebuild
+changes the relationship completely: the bus is Priya's protector,
+her mother is the active threat, and 31 passengers are the witnesses
+who make boarding unbearable. Two exact times, one stolen seat, and
+a final word that turns a missed stop into an act of mercy.
 
 ## Run
 
